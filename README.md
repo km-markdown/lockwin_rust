@@ -70,7 +70,7 @@ cargo build --release
 ### 默认密码
 
 ```rust
-const PASSWORD: &str = "Lock@2026";
+const PASSWORD: &str = "Lock@1234";
 ```
 
 **请务必在编译前修改为你自己的密码。**
